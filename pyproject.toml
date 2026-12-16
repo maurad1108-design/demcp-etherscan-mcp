@@ -1,0 +1,6 @@
+[project]
+name = "etherscan-mcp"
+version = "0.1.0"
+description = "MCP perso pour l'API Etherscan V2 avec clé API perso"
+requires-python = ">=3.11"
+dependencies = ["mcp[cli]>=1.0,<2"]
