@@ -20,7 +20,7 @@ BASE = "https://api.etherscan.io/v2/api"
 CHAINS = {
     "ethereum": 1, "mainnet": 1,
     "arbitrum": 42161, "polygon": 137, "bnb": 56, "bsc": 56,
-    "optimism": 10, "base": 8453, "blast": 81457, "linea": 59144,
+    "optimism": 10, "base": 8453, "linea": 59144,
 }
 
 
